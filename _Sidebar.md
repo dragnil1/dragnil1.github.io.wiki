@@ -21,5 +21,5 @@ Checklists
 [User Experience](User-Experience)
 Team
 
-[Member](Member)
+[Member](Members)
 [Working Preferences](Working-Preferences)
